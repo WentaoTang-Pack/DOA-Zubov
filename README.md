@@ -22,5 +22,3 @@ computed; re-running a notebook skips records that already exist (delete the JSO
 - `examples.py`     – the four systems (used by `make_figures.py`; identical to the notebook definitions)
 - `make_figures.py` – figure and table generation
 - `tune.py`, `tune_edmd.py` – hyperparameter selection on a separate tuning dataset (seed 12345)
-
-`archive/` holds earlier script-based runs (identical accuracies, different timings).
